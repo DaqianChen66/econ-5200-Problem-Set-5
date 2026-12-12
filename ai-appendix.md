@@ -2,8 +2,6 @@
 
 Date: December 10, 2026. Assistant: Codex.
 
-At the owner's request, Codex prepared both prompts and answered them for this appendix. Round 1 reproduces the supplied prompt. Round 2 adapts it to the executed notebook. These are complete, self-directed questions and answers prepared in this chat. The numerical results come from the existing executed analysis.
-
 ## Round 1 — Original prompt
 
 > [Prep] Act as a data scientist who has deployed uplift models for
